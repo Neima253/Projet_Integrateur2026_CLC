@@ -1,0 +1,32 @@
+* [33m2513122[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Add files via upload
+*   [33mbf8d873[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Merge pull request #3 from pns200387/styve-brach
+[32m|[m[33m\[m  
+[32m|[m * [33m3e13bdc[m[33m ([m[1;31morigin/styve-brach[m[33m, [m[1;32mstyve-brach[m[33m)[m Correction de l'affichage du commandite du type equipe, car lorsque les joueurs etaient ajoutes c etait sans equipe  pourtant  cest un commandite de type equipe
+* [33m|[m [33mb313ddc[m Merge pull request #2 from pns200387/styve-brach
+[34m|[m[33m\[m[33m|[m 
+[34m|[m * [33mfb7bb1a[m Fin de l'inscription en tant que Commanditaire et debut de gestion des participant et de leur espace personnel
+[34m|[m * [33m10c93c5[m Creation des table participants pour lister tous les jours du tournoi car les commandites de type place et equipe enregistre leur joueur qui ne sont pas des utilisateurs du systeme. Mise a jour de la transaction pour l'inscription d'un employeRetraite
+[34m|[m [35m|[m * [33mdeef1bb[m[33m ([m[1;35mrefs/stash[m[33m)[m WIP on fadimatou-dev: b2c6142 Recuperation de la liste des equipes lors de l'inscription d'un employe au tournoi et creation d'une grille tarifaire dans le formulaire d'inscription des employes
+[34m|[m [35m|[m[35m/[m[1;31m|[m 
+[34m|[m [35m|[m * [33m4a06006[m index on fadimatou-dev: b2c6142 Recuperation de la liste des equipes lors de l'inscription d'un employe au tournoi et creation d'une grille tarifaire dans le formulaire d'inscription des employes
+[34m|[m [35m|[m[35m/[m  
+[34m|[m * [33mb2c6142[m[33m ([m[1;32mfadimatou-dev[m[33m)[m Recuperation de la liste des equipes lors de l'inscription d'un employe au tournoi et creation d'une grille tarifaire dans le formulaire d'inscription des employes
+[34m|[m * [33m3e04e40[m modification de certaines route du  frontend
+[34m|[m * [33m55f6e52[m Logique Metier S'inscrire au tournoi
+[34m|[m * [33m376a26c[m UI/UX Design start : page d'accueil
+[34m|[m * [33m58acf12[m gestion des inscriptions
+[34m|[m * [33meaa713f[m Creation des pages de navigation du frontend
+[34m|[m[34m/[m  
+*   [33m86d13cb[m[33m ([m[1;31morigin/neima-branch[m[33m, [m[1;31morigin/Fadimatou_main[m[33m)[m Merge pull request #1 from pns200387/styve-brach
+[1;32m|[m[1;33m\[m  
+[1;32m|[m * [33ma590a48[m mise en place de la structure du projet : hierachisation des fichiers
+[1;32m|[m * [33m2f5495b[m mis a jour du readme avec la structure du projet et les commentaire  de ceci sera fait
+[1;32m|[m * [33m4b4669e[m Enhance README with development environment setup
+[1;32m|[m * [33m6efba87[m mise en place de l<environnement de developpement phase1
+[1;32m|[m[1;32m/[m  
+* [33m958580a[m Ajout du cahier de Conception
+* [33m4597c97[m Delete Document (1).docx
+* [33m5724ede[m cahier de charge 1
+* [33m7cdf5d4[m Delete Document (1).docx
+* [33mf2aae45[m ajout
+* [33m4b6b186[m Initial commit

@@ -1,0 +1,131 @@
+@import "tailwindcss";
+/* Global styles for the application */
+
+/* Récuperer tous les codes couleurs utliser sur le site de la cité collégiale*/
+
+:root {
+    --jaune-po: #fbd824;
+    --jaune-po-alpha: rgba(251, 216, 36, 0.25);
+    --orange-po: #B66000;
+    --orange-po-alpha: rgba(182, 97, 0, 0.25);
+    --rouge-po: #d02338;
+    --rouge-po-alpha: rgba(208, 35, 56, 0.25);
+    --voilet-po: #9A649C;
+    --voilet-po-alpha: rgba(183, 129, 185, 0.25);
+    --blue-po: #2F7BB5;
+    --blue-po-alpha: rgba(48, 124, 182, 0.25);
+    --pink-po: #AB6173;
+    --pink-po-alpha: rgba(171, 97, 115, 0.25);
+    --green-po: #458614;
+    --green-po-alpha: rgba(69, 134, 20, 0.25);
+    --mint: #E9F2ED;
+    --algue: #94cb99;
+    --blackGreen: #181D1B;
+    --darkGreen: #173f31;
+    --darkGreen2: #246650;
+    --mediumGreen: #268249;
+    --green: #37BC67;
+    --darkBlue: #477592;
+    --mediumBlue: #339ebe;
+    --violet: #57517c;
+    --black: #000000;
+    --darkGray: #333;
+    --med-gray: #A0A0A0;
+    --gray-light: #EDEDED;
+    --white: #FFFFFF;
+    --nightBlue: #284a62;
+    --aqua: #c3e0ce;
+    --mauve: #bca7c9;
+    --off-white: #eee;
+    --orange: #f0ad4e;
+    --yellow: #fbe33c;
+    --red: #AA4643;
+    --black-clear: rgba(0, 0, 0, 0.0);
+    --purple: #9a3186;
+    --blue-poudre: #e5f0ef;
+    --drk-orange: #925500;
+
+/* Couleurs principales pour le thème */
+    --primary-color: #181D1B;
+    --secondary-color: #173f31;
+    --tertiary-color: #246650;
+    --quaternary-color: #268249;
+    --quinary-color: #37BC67;
+    --senary-color: #477592;
+    --septenary-color: #339ebe;
+    
+
+    /* Couleurs de fond pour les bouttons */
+
+    --bg-primary-color: #181D1B;
+    --bg-secondary-color: #173f31;
+    --bg-tertiary-color: #246650;
+    --bg-quaternary-color: #bca7c9;
+    --bg-transparent: rgba(0, 0, 0, 0.0);
+
+    /* Couleurs de texte pour les bouttons */
+    --text-primary-color: #FFFFFF;
+    --text-secondary-color: #000000;
+    --text-tertiary-color: #333;
+    --text-quaternary-color: #A0A0A0;
+    --text-quinary-color: #EDEDED;  
+    
+    
+
+    /* Couleurs d'arrière-plan pour les éléments de l'interface utilisateur */
+    --bg-light: #EDEDED;
+    --bg-dark: #333;
+    --bg-medium: #A0A0A0;
+    --bg-overlay: rgba(0, 0, 0, 0.5);
+
+    /* taille de police pour les titres et les textes */
+    --font-size-h1: 2.25rem; /* 36px */
+    --font-size-h2: 1.875rem; /* 30px */
+    --font-size-h3: 1.5rem; /* 24px */
+    --font-size-h4: 1.25rem; /* 20px */
+    --font-size-h5: 1.125rem; /* 18px */
+    --font-size-h6: 1rem; /* 16px */
+    --font-size-body-base: 1rem; /* 16px */
+    --font-size-body-sm: 0.875rem; /* 14px */
+    --font-size-caption1: 0.75rem; /* 12px */
+    --font-size-caption2: 0.625rem; /* 10px */
+    --font-size-caption3: 0.625rem; /* 10px */
+    --font-size-overline: 0.625rem; /* 10px */
+
+    /* Espacement pour les marges et les paddings */
+    --spacing-xs: 0.25rem; /* 4px */
+    --spacing-sm: 0.5rem; /* 8px */
+    --spacing-md: 1rem; /* 16px */
+    --spacing-lg: 1.5rem; /* 24px */
+    --spacing-xl: 2rem; /* 32px */  
+
+    /* Taille de bordure pour les éléments de l'interface utilisateur */
+    --border-width-thin: 1px;
+    --border-width-medium: 2px;
+    --border-width-thick: 4px;
+
+    /* Rayon de bordure pour les éléments de l'interface utilisateur */
+    --border-radius-sm: 4px;
+    --border-radius-md: 8px;
+    --border-radius-lg: 16px;
+    --border-radius-perso1: 12px;
+    --border-radius-perso2: 20px;
+    --border-radius-perso3: 50px;
+    --border-radius-persoFull: 9999px;
+
+    /* Taille d'icône pour les éléments de l'interface utilisateur */
+    --icon-size-xxs:12px;
+    --icon-size-xs: 16px;
+    --icon-size-sm: 18px;
+    --icon-size-md: 20px;
+    --icon-size-lg: 22px; 
+    --icon-size-xl: 24px;
+}
+
+a:hover {
+  color: var(--tertiary-color);
+  text-decoration: underline;
+ /* changer la taille du texte */
+ 
+}
+
